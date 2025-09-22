@@ -7,8 +7,8 @@ export default [
     config: {
       enabled: true,
       origin: [
+        'https://strapi-blog-app.vercel.app', // frontend deploy url
         'http://localhost:5173', // dev frontend
-        'https://udev-social.onrender.com', // frontend deploy url
       ],
       headers: '*',
     },
