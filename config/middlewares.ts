@@ -8,7 +8,9 @@ export default [
       enabled: true,
       origin: [
         'https://strapi-blog-app.vercel.app', // frontend deploy url
-        'http://localhost:5173', // dev frontend
+        'http://localhost:5173', // dev frontend,
+        'http://localhost:3000',
+        'https://cypress-blogsite.vercel.app'
       ],
       headers: '*',
     },
