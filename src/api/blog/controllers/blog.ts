@@ -30,10 +30,8 @@ export default factories.createCoreController('api::blog.blog', ({ strapi }) => 
     // slug bo‘yicha blogni topamiz
     const entry = await strapi.db.query('api::blog.blog').findOne({
       where: { slug },
-    });
-    console.log(entry);
-    console.log(ctx.request.body);
-
+    }); 
+    
     if (!entry) {
       return ctx.notFound('Blog not found');
     }
